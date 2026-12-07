@@ -1,0 +1,229 @@
+{
+  "n_samples": 157,
+  "sensitivity": {
+    "minus20": {
+      "label": "-20% (960/1440)",
+      "thresholds": {
+        "mq_alert_on": 960,
+        "mq_alert_off": 800,
+        "mq_danger_on": 1440,
+        "mq_danger_off": 1280
+      },
+      "firmware_exact_match": "156/157",
+      "single_sensor_counts": {
+        "Warm-up": 17,
+        "Alert": 12,
+        "Danger": 37,
+        "Normal": 87,
+        "Fault": 4
+      },
+      "corroborated_counts": {
+        "Warm-up": 17,
+        "Alert": 32,
+        "Alert (Solar IR)": 13,
+        "Normal": 87,
+        "Fault": 5,
+        "Danger": 3
+      },
+      "single_cue_danger_1s": 34,
+      "multi_cue_danger_1s": 3,
+      "single_cue_danger_cor": 0,
+      "multi_cue_danger_cor": 3,
+      "final_episode_first_danger_1s_s": 143.852,
+      "final_episode_first_danger_cor_s": 171.406
+    },
+    "nominal": {
+      "label": "Nominal (1200/1800)",
+      "thresholds": {
+        "mq_alert_on": 1200,
+        "mq_alert_off": 1000,
+        "mq_danger_on": 1800,
+        "mq_danger_off": 1600
+      },
+      "firmware_exact_match": "157/157",
+      "single_sensor_counts": {
+        "Warm-up": 17,
+        "Alert": 11,
+        "Danger": 37,
+        "Normal": 88,
+        "Fault": 4
+      },
+      "corroborated_counts": {
+        "Warm-up": 17,
+        "Alert": 31,
+        "Alert (Solar IR)": 13,
+        "Normal": 88,
+        "Fault": 5,
+        "Danger": 3
+      },
+      "single_cue_danger_1s": 34,
+      "multi_cue_danger_1s": 3,
+      "single_cue_danger_cor": 0,
+      "multi_cue_danger_cor": 3,
+      "final_episode_first_danger_1s_s": 143.852,
+      "final_episode_first_danger_cor_s": 171.406
+    },
+    "plus20": {
+      "label": "+20% (1440/2160)",
+      "thresholds": {
+        "mq_alert_on": 1440,
+        "mq_alert_off": 1200,
+        "mq_danger_on": 2160,
+        "mq_danger_off": 1920
+      },
+      "firmware_exact_match": "155/157",
+      "single_sensor_counts": {
+        "Warm-up": 17,
+        "Alert": 10,
+        "Danger": 35,
+        "Normal": 90,
+        "Fault": 5
+      },
+      "corroborated_counts": {
+        "Warm-up": 17,
+        "Alert": 29,
+        "Alert (Solar IR)": 13,
+        "Normal": 90,
+        "Fault": 5,
+        "Danger": 3
+      },
+      "single_cue_danger_1s": 32,
+      "multi_cue_danger_1s": 3,
+      "single_cue_danger_cor": 0,
+      "multi_cue_danger_cor": 3,
+      "final_episode_first_danger_1s_s": 143.852,
+      "final_episode_first_danger_cor_s": 171.406
+    }
+  },
+  "episodes": [
+    {
+      "episode": "E1: Isolated lighter sweeps (1-4 & 5/5 ch, warm-up)",
+      "window_s": "14.0-24.0",
+      "type": "Single-cue",
+      "n": 10,
+      "first_cue_s": 15.137,
+      "s1_counts": {
+        "Warm-up": 4,
+        "Alert": 3,
+        "Danger": 3
+      },
+      "cor_counts": {
+        "Warm-up": 4,
+        "Alert": 4,
+        "Alert (Solar IR)": 2
+      },
+      "s1_danger_n": 3,
+      "cor_danger_n": 0,
+      "s1_time_to_danger_s": 1.13,
+      "cor_time_to_danger_s": null
+    },
+    {
+      "episode": "E2: Isolated lighter 1-4 ch (cold, MQ=0)",
+      "window_s": "35.0-50.0",
+      "type": "Single-cue",
+      "n": 13,
+      "first_cue_s": 36.032,
+      "s1_counts": {
+        "Alert": 2,
+        "Danger": 11
+      },
+      "cor_counts": {
+        "Alert": 13
+      },
+      "s1_danger_n": 11,
+      "cor_danger_n": 0,
+      "s1_time_to_danger_s": 2.16,
+      "cor_time_to_danger_s": null
+    },
+    {
+      "episode": "E3: Uncorroborated 5/5 IR saturation (MQ=0)",
+      "window_s": "51.0-55.0",
+      "type": "Single-cue",
+      "n": 3,
+      "first_cue_s": 51.4,
+      "s1_counts": {
+        "Alert": 1,
+        "Danger": 2
+      },
+      "cor_counts": {
+        "Alert (Solar IR)": 3
+      },
+      "s1_danger_n": 2,
+      "cor_danger_n": 0,
+      "s1_time_to_danger_s": 1.14,
+      "cor_time_to_danger_s": null
+    },
+    {
+      "episode": "E4: Smoke-only plume (MQ 1249-1895, no flame)",
+      "window_s": "120.0-132.0",
+      "type": "Single-cue",
+      "n": 10,
+      "first_cue_s": 124.189,
+      "s1_counts": {
+        "Normal": 5,
+        "Alert": 2,
+        "Danger": 2,
+        "Fault": 1
+      },
+      "cor_counts": {
+        "Normal": 5,
+        "Alert": 3,
+        "Fault": 2
+      },
+      "s1_danger_n": 2,
+      "cor_danger_n": 0,
+      "s1_time_to_danger_s": 4.41,
+      "cor_time_to_danger_s": null
+    },
+    {
+      "episode": "E5: Isolated flame + 5/5 IR before smoke arrives",
+      "window_s": "141.0-170.5",
+      "type": "Single-cue->Multi",
+      "n": 20,
+      "first_cue_s": 141.447,
+      "s1_counts": {
+        "Alert": 2,
+        "Danger": 16,
+        "Normal": 2
+      },
+      "cor_counts": {
+        "Alert": 10,
+        "Alert (Solar IR)": 8,
+        "Normal": 2
+      },
+      "s1_danger_n": 16,
+      "cor_danger_n": 0,
+      "s1_time_to_danger_s": 2.41,
+      "cor_time_to_danger_s": null
+    },
+    {
+      "episode": "E6: Corroborated flame + smoke + heat surge",
+      "window_s": "171.0-175.0",
+      "type": "Multi-cue",
+      "n": 4,
+      "first_cue_s": 171.406,
+      "s1_counts": {
+        "Danger": 3,
+        "Normal": 1
+      },
+      "cor_counts": {
+        "Danger": 3,
+        "Normal": 1
+      },
+      "s1_danger_n": 3,
+      "cor_danger_n": 3,
+      "s1_time_to_danger_s": 0.0,
+      "cor_time_to_danger_s": 0.0
+    }
+  ],
+  "combined_final_fire_sequence": {
+    "window_s": "141.45-173.59",
+    "first_flame_s": 141.447,
+    "single_sensor_first_danger_s": 143.852,
+    "corroborated_first_danger_s": 171.406,
+    "single_sensor_delay_from_flame_s": 2.41,
+    "corroborated_delay_from_flame_s": 29.96,
+    "corroboration_hold_tradeoff_delta_s": 27.55
+  },
+  "nominal_mismatches": []
+}

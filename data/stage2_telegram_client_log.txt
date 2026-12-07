@@ -1,0 +1,819 @@
+[12/2/2026 4:14 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Sensor ESP-NOW offline) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 0 ADC (Raw 0, 0 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: OFFLINE | RSSI 0 dBm | RTT - | PDR 0.0%
+Uptime GW : 0j 0m 5d
+[12/2/2026 4:33 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.5%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.75 ms | PDR 100.0%
+Uptime GW : 0j 0m 18d
+[12/2/2026 4:33 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.75 ms | PDR 100.0%
+Uptime GW : 0j 0m 19d
+[12/2/2026 4:33 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 3.92 ms | PDR 100.0%
+Uptime GW : 0j 0m 20d
+[12/2/2026 4:33 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 3.92 ms | PDR 100.0%
+Uptime GW : 0j 0m 21d
+[12/2/2026 4:33 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.72 ms | PDR 100.0%
+Uptime GW : 0j 0m 23d
+[12/2/2026 4:34 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.0%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.75 ms | PDR 100.0%
+Uptime GW : 0j 1m 3d
+[12/2/2026 4:34 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.9%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.85 ms | PDR 100.0%
+Uptime GW : 0j 1m 6d
+[12/2/2026 4:34 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.85 ms | PDR 100.0%
+Uptime GW : 0j 1m 7d
+[12/2/2026 4:34 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.62 ms | PDR 100.0%
+Uptime GW : 0j 1m 9d
+[12/2/2026 4:34 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 2.69 ms | PDR 100.0%
+Uptime GW : 0j 1m 11d
+[12/2/2026 4:41 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.5%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -42 dBm | RTT 2.63 ms | PDR 100.0%
+Uptime GW : 0j 2m 3d
+[12/2/2026 4:41 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -43 dBm | RTT 4.32 ms | PDR 100.0%
+Uptime GW : 0j 2m 13d
+[12/2/2026 4:41 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 88.1%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -48 dBm | RTT 2.54 ms | PDR 100.0%
+Uptime GW : 0j 2m 29d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.2%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -48 dBm | RTT 2.60 ms | PDR 100.0%
+Uptime GW : 0j 2m 39d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.2%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -48 dBm | RTT 2.69 ms | PDR 100.0%
+Uptime GW : 0j 2m 42d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.2%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.73 ms | PDR 100.0%
+Uptime GW : 0j 2m 44d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.6 C | 86.9%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -48 dBm | RTT 2.59 ms | PDR 100.0%
+Uptime GW : 0j 2m 48d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [TES KONEKSI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Uji kirim manual dari Gateway/Web) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -48 dBm | RTT 2.60 ms | PDR 100.0%
+Uptime GW : 0j 2m 51d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.5%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D5 KANAN JAUH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -37 dBm | RTT 2.57 ms | PDR 100.0%
+Uptime GW : 0j 2m 59d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D5 KANAN JAUH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.6 C | 86.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (2/5 kanal, Zona: D5 KANAN JAUH, Puncak 80 ADC)
+Tautan WSN: TERHUBUNG | RSSI -41 dBm | RTT 2.66 ms | PDR 100.0%
+Uptime GW : 0j 3m 1d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Di bawah ambang demo) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -42 dBm | RTT 2.64 ms | PDR 100.0%
+Uptime GW : 0j 3m 5d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (4/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -37 dBm | RTT 2.67 ms | PDR 100.0%
+Uptime GW : 0j 3m 7d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Di bawah ambang demo) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.6 C | 86.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -38 dBm | RTT 2.64 ms | PDR 100.0%
+Uptime GW : 0j 3m 11d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (3/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -37 dBm | RTT 2.59 ms | PDR 100.0%
+Uptime GW : 0j 3m 14d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.6 C | 86.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 356 ADC)
+Tautan WSN: TERHUBUNG | RSSI -38 dBm | RTT 2.60 ms | PDR 100.0%
+Uptime GW : 0j 3m 19d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (3/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -41 dBm | RTT 4.64 ms | PDR 100.0%
+Uptime GW : 0j 3m 21d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 2.99 ms | PDR 100.0%
+Uptime GW : 0j 3m 25d
+[12/2/2026 4:42 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (5/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -71 dBm | RTT 2.55 ms | PDR 100.0%
+Uptime GW : 0j 3m 27d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.5%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -63 dBm | RTT 3.77 ms | PDR 100.0%
+Uptime GW : 0j 3m 40d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.4%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (2/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 3.77 ms | PDR 100.0%
+Uptime GW : 0j 3m 41d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Di bawah ambang demo) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.2%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -53 dBm | RTT 2.86 ms | PDR 100.0%
+Uptime GW : 0j 3m 52d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.1%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (5/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -51 dBm | RTT 2.90 ms | PDR 100.0%
+Uptime GW : 0j 3m 55d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Di bawah ambang demo) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.2%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 4.19 ms | PDR 100.0%
+Uptime GW : 0j 3m 59d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.1%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 230 ADC)
+Tautan WSN: TERHUBUNG | RSSI -54 dBm | RTT 3.27 ms | PDR 100.0%
+Uptime GW : 0j 4m 3d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.1%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (1/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -54 dBm | RTT 2.80 ms | PDR 100.0%
+Uptime GW : 0j 4m 5d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (MQ di ambang siaga) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.5%
+Asap MQ-2 : 1260 ADC (Raw 1518, 1360 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -60 dBm | RTT 3.46 ms | PDR 100.0%
+Uptime GW : 0j 4m 18d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (MQ di ambang bahaya) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 86.5%
+Asap MQ-2 : 1812 ADC (Raw 2035, 1779 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -59 dBm | RTT 3.46 ms | PDR 100.0%
+Uptime GW : 0j 4m 19d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (MQ di ambang siaga) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.4%
+Asap MQ-2 : 1527 ADC (Raw 2590, 2217 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -57 dBm | RTT 2.63 ms | PDR 100.0%
+Uptime GW : 0j 4m 23d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (MQ di ambang bahaya) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.4%
+Asap MQ-2 : 2034 ADC (Raw 2703, 2308 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -57 dBm | RTT 2.63 ms | PDR 100.0%
+Uptime GW : 0j 4m 23d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.1%
+Asap MQ-2 : 107 ADC (Raw 76, 205 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D4 KANAN, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -56 dBm | RTT 3.61 ms | PDR 100.0%
+Uptime GW : 0j 4m 28d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D4 KANAN) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 87.1%
+Asap MQ-2 : 34 ADC (Raw 23, 159 mV)
+Api 5-Ch  : TERKONFIRMASI (3/5 kanal, Zona: D4 KANAN, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -63 dBm | RTT 3.61 ms | PDR 100.0%
+Uptime GW : 0j 4m 29d
+[12/2/2026 4:43 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Di bawah ambang demo) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.1 C | 89.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -63 dBm | RTT 2.62 ms | PDR 100.0%
+Uptime GW : 0j 4m 34d
+[12/2/2026 4:44 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 30.1 C | 94.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D4 KANAN, Puncak 368 ADC)
+Tautan WSN: TERHUBUNG | RSSI -61 dBm | RTT 2.54 ms | PDR 100.0%
+Uptime GW : 0j 4m 39d
+[12/2/2026 4:44 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D4 KANAN) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 30.1 C | 94.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (1/5 kanal, Zona: D4 KANAN, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -54 dBm | RTT 2.72 ms | PDR 100.0%
+Uptime GW : 0j 4m 40d
+[12/2/2026 4:44 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 37.4 C | 62.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -50 dBm | RTT 3.50 ms | PDR 100.0%
+Uptime GW : 0j 5m 8d
+[12/2/2026 4:44 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: MUTE
+--------------------------------
+Suhu / RH : 36.8 C | 63.0%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.61 ms | PDR 100.0%
+Uptime GW : 0j 5m 13d
+[12/2/2026 4:44 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 36.3 C | 63.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -48 dBm | RTT 2.89 ms | PDR 100.0%
+Uptime GW : 0j 5m 21d
+[12/2/2026 4:44 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 34.7 C | 66.6%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 3.98 ms | PDR 100.0%
+Uptime GW : 0j 5m 33d
+[12/2/2026 4:45 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 33.8 C | 69.1%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -58 dBm | RTT 2.63 ms | PDR 100.0%
+Uptime GW : 0j 5m 39d
+[12/2/2026 4:45 AM] RimbaNet - ESP32: [STATUS TERKINI] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Permintaan status dari Telegram) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 33.4 C | 70.2%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -61 dBm | RTT 2.61 ms | PDR 100.0%
+Uptime GW : 0j 5m 45d
+[12/2/2026 4:49 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.9 C | 85.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.69 ms | PDR 90.9%
+Uptime GW : 0j 0m 22d
+[12/2/2026 4:49 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.9 C | 85.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (1/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.69 ms | PDR 91.7%
+Uptime GW : 0j 0m 23d
+[12/2/2026 4:49 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Di bawah ambang demo) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.9 C | 86.1%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -61 dBm | RTT 2.66 ms | PDR 94.6%
+Uptime GW : 0j 0m 29d
+[12/2/2026 4:49 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.9 C | 86.2%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (4/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 2.78 ms | PDR 95.8%
+Uptime GW : 0j 0m 39d
+[12/2/2026 4:49 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.9 C | 86.0%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 3.00 ms | PDR 96.7%
+Uptime GW : 0j 0m 44d
+[12/2/2026 4:49 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 86.0%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D5 KANAN JAUH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -51 dBm | RTT 2.70 ms | PDR 96.9%
+Uptime GW : 0j 0m 47d
+[12/2/2026 4:50 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.8 C | 85.9%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -50 dBm | RTT 2.69 ms | PDR 97.8%
+Uptime GW : 0j 0m 54d
+[12/2/2026 4:52 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D4 KANAN, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -65 dBm | RTT 2.98 ms | PDR 100.0%
+Uptime GW : 0j 0m 12d
+[12/2/2026 4:52 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (4/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -59 dBm | RTT 2.98 ms | PDR 100.0%
+Uptime GW : 0j 0m 13d
+[12/2/2026 4:52 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: GANGGUAN (Periksa DHT22 sensor) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -59 dBm | RTT 9.54 ms | PDR 100.0%
+Uptime GW : 0j 0m 17d
+[12/2/2026 4:52 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D3 TENGAH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.5%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (1/5 kanal, Zona: D3 TENGAH, Puncak 106 ADC)
+Tautan WSN: TERHUBUNG | RSSI -62 dBm | RTT 2.49 ms | PDR 100.0%
+Uptime GW : 0j 0m 21d
+[12/2/2026 4:52 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: NORMAL (Di bawah ambang demo) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.6%
+Asap MQ-2 : 84 ADC (Raw 243, 340 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -58 dBm | RTT 2.66 ms | PDR 100.0%
+Uptime GW : 0j 0m 24d
+[12/2/2026 4:52 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (MQ di ambang siaga) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.7%
+Asap MQ-2 : 1226 ADC (Raw 1670, 1482 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.64 ms | PDR 100.0%
+Uptime GW : 0j 0m 30d
+[12/2/2026 4:52 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (MQ di ambang bahaya) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.7%
+Asap MQ-2 : 1864 ADC (Raw 2090, 1820 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.64 ms | PDR 100.0%
+Uptime GW : 0j 0m 30d
+[12/2/2026 4:53 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.4%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -51 dBm | RTT 2.65 ms | PDR 100.0%
+Uptime GW : 0j 0m 45d
+[12/2/2026 4:53 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.5 C | 87.4%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -54 dBm | RTT 2.64 ms | PDR 100.0%
+Uptime GW : 0j 0m 52d
+[12/2/2026 4:53 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.4 C | 87.4%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D4 KANAN, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -58 dBm | RTT 2.59 ms | PDR 100.0%
+Uptime GW : 0j 1m 12d
+[12/2/2026 4:53 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.4 C | 87.5%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -60 dBm | RTT 3.38 ms | PDR 100.0%
+Uptime GW : 0j 1m 16d
+[12/2/2026 4:54 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Sensor ESP-NOW offline) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 28.7 C | 93.4%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: OFFLINE | RSSI -52 dBm | RTT 2.57 ms | PDR 100.0%
+Uptime GW : 0j 1m 40d
+[12/2/2026 4:54 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Sensor ESP-NOW offline) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 0 ADC (Raw 0, 0 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: OFFLINE | RSSI 0 dBm | RTT - | PDR 0.0%
+Uptime GW : 0j 0m 5d
+[12/2/2026 4:54 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Sensor ESP-NOW offline) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 0 ADC (Raw 0, 0 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: OFFLINE | RSSI 0 dBm | RTT - | PDR 0.0%
+Uptime GW : 0j 0m 5d
+[12/2/2026 4:56 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Sensor ESP-NOW offline) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 0 ADC (Raw 0, 0 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: OFFLINE | RSSI 0 dBm | RTT - | PDR 0.0%
+Uptime GW : 0j 0m 5d
+[12/2/2026 4:57 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.2 C | 84.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D5 KANAN JAUH, Puncak 580 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 4.26 ms | PDR 100.0%
+Uptime GW : 0j 0m 14d
+[12/2/2026 4:57 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D5 KANAN JAUH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.2 C | 84.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (2/5 kanal, Zona: D5 KANAN JAUH, Puncak 29 ADC)
+Tautan WSN: TERHUBUNG | RSSI -51 dBm | RTT 4.26 ms | PDR 100.0%
+Uptime GW : 0j 0m 15d
+[12/2/2026 4:57 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: SIAGA (Api sesaat (konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.2 C | 84.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D2 KIRI, Puncak 522 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.73 ms | PDR 100.0%
+Uptime GW : 0j 0m 21d
+[12/2/2026 4:57 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: DEMO
+Status: BAHAYA (API: D1 KIRI JAUH) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.2 C | 84.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERKONFIRMASI (3/5 kanal, Zona: D1 KIRI JAUH, Puncak 147 ADC)
+Tautan WSN: TERHUBUNG | RSSI -48 dBm | RTT 2.75 ms | PDR 100.0%
+Uptime GW : 0j 0m 22d
+[12/2/2026 4:57 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.1 C | 85.0%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -45 dBm | RTT 2.80 ms | PDR 100.0%
+Uptime GW : 0j 0m 35d
+[12/2/2026 4:57 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.1 C | 85.3%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -69 dBm | RTT 2.56 ms | PDR 100.0%
+Uptime GW : 0j 0m 49d
+[12/2/2026 4:58 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Periksa DHT22 sensor) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -53 dBm | RTT 6.70 ms | PDR 100.0%
+Uptime GW : 0j 1m 36d
+[12/2/2026 4:58 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.3 C | 89.4%
+Asap MQ-2 : 1 ADC (Raw 1, 144 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -53 dBm | RTT 2.70 ms | PDR 100.0%
+Uptime GW : 0j 1m 39d
+[12/2/2026 4:59 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Asap tunggal (tunggu konfirmasi)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 29.9 C | 84.5%
+Asap MQ-2 : 1249 ADC (Raw 1743, 1538 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -55 dBm | RTT 2.73 ms | PDR 100.0%
+Uptime GW : 0j 2m 4d
+[12/2/2026 4:59 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Periksa DHT22 sensor) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 2822 ADC (Raw 2833, 2411 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.69 ms | PDR 100.0%
+Uptime GW : 0j 2m 8d
+[12/2/2026 4:59 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 30.0 C | 82.0%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D3 TENGAH, Puncak 480 ADC)
+Tautan WSN: TERHUBUNG | RSSI -51 dBm | RTT 2.64 ms | PDR 100.0%
+Uptime GW : 0j 2m 21d
+[12/2/2026 4:59 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 30.0 C | 81.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -52 dBm | RTT 2.67 ms | PDR 100.0%
+Uptime GW : 0j 2m 38d
+[12/2/2026 4:59 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 30.0 C | 81.7%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D4 KANAN, Puncak 303 ADC)
+Tautan WSN: TERHUBUNG | RSSI -50 dBm | RTT 2.69 ms | PDR 100.0%
+Uptime GW : 0j 2m 43d
+[12/2/2026 4:59 AM] RimbaNet - ESP32: [DARURAT BAHAYA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: BAHAYA (Fusi: Api + Asap MQ-2) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 32.0 C | 100.0%
+Asap MQ-2 : 1374 ADC (Raw 1922, 1684 mV)
+Api 5-Ch  : TERKONFIRMASI (3/5 kanal, Zona: D4 KANAN, Puncak 143 ADC)
+Tautan WSN: TERHUBUNG | RSSI -67 dBm | RTT 2.71 ms | PDR 100.0%
+Uptime GW : 0j 2m 50d
+[12/2/2026 5:00 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 35.8 C | 100.0%
+Asap MQ-2 : 988 ADC (Raw 298, 381 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 95 ADC)
+Tautan WSN: TERHUBUNG | RSSI -62 dBm | RTT 3.04 ms | PDR 100.0%
+Uptime GW : 0j 2m 53d
+[12/2/2026 5:00 AM] RimbaNet - ESP32: [PERINGATAN SIAGA] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: SIAGA (Api tunggal (tunggu asap/panas)) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 37.1 C | 100.0%
+Asap MQ-2 : 177 ADC (Raw 164, 276 mV)
+Api 5-Ch  : TERPICU (1/5 kanal, Zona: D4 KANAN, Puncak 511 ADC)
+Tautan WSN: TERHUBUNG | RSSI -46 dBm | RTT 3.44 ms | PDR 100.0%
+Uptime GW : 0j 2m 57d
+[12/2/2026 5:01 AM] RimbaNet - ESP32: [GANGGUAN NODE] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: GANGGUAN (Periksa DHT22 sensor) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : ERR | ERR
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -49 dBm | RTT 2.68 ms | PDR 100.0%
+Uptime GW : 0j 4m 14d
+[12/2/2026 5:01 AM] RimbaNet - ESP32: [PULIH NORMAL] RimbaNet Monitoring
+Perangkat: RIMBANET_GW01 | Profil: OPERASIONAL
+Status: NORMAL (Di bawah ambang operasional) | Buzzer: AKTIF
+--------------------------------
+Suhu / RH : 37.1 C | 61.8%
+Asap MQ-2 : 0 ADC (Raw 0, 142 mV)
+Api 5-Ch  : AMAN (0/5 kanal, Zona: TIDAK ADA, Puncak 0 ADC)
+Tautan WSN: TERHUBUNG | RSSI -50 dBm | RTT 2.73 ms | PDR 100.0%
+Uptime GW : 0j 4m 24d

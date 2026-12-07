@@ -1,0 +1,416 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:4876
+ho 0 tail 12 room 4
+load:0x40078000,len:16532
+load:0x40080400,len:3500
+entry 0x400805b4
+I2C menjawab pada 0x3C; mencoba driver SH1106G.
+Hotspot Gateway: RimbaNet_Gateway (Ch 1) | IP: 192.168.4.1
+[WIFI-STA] Menghubungkan ke router tersimpan: POCO X3 NFC
+Web monitoring: http://192.168.4.1/
+[ESP-NOW] Gateway siap menerima Auto-Pairing dari PCB Sensor...
+
+=== RIMBANET GATEWAY (ESP-NOW 2-ARAH + TELEGRAM + WEB KONTROL) ===
+MAC Gateway STA: 20:50:0D:76:D7:58 | Hotspot: RimbaNet_Gateway (Ch 6) | Reset: POWERON
+A = ASLI otomatis (terima ESP-NOW dari PCB Sensor)
+D = Testing DHT22 | M = Testing MQ-2 | F = Testing Api 5-Ch
+K = Perintahkan Sensor rekam baseline MQ 30 detik (setelah jeda 60s)
+L/H = Set polaritas api LOW/HIGH ke Sensor | B/C/W = (Mode F) kalibrasi 5-Ch
+V = Tes LED Gateway 4s | Z = Tes Buzzer Gateway 1s | U = Mute/Unmute Buzzer | T = Tes Telegram
+0=normal | 1=suhu siaga | 2=suhu bahaya | 3=MQ siaga | 4=MQ bahaya
+5=api 5-ch (D3 tengah) | 6=semua bahaya | 7=DHT error | 8=MQ nol | ?=menu
+[+00:00:01.000] [ASLI m=A p=OPS] STATUS=MENUNGGU Bz=OFF | T=nanC RH=nan% MQ=0(raw=0,0mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: OFFLINE | RSSI=0dBm | RTT=-1.00ms | PDR=0.0% (0/0) | SensorACK=0/0 | Sebab=Menunggu ESP-NOW sensor
+[ESP-NOW] Status link: TERHUBUNG dengan Node Sensor.
+Web melalui router: http://10.39.69.34/ (Channel Wi-Fi aktif: 6 | NTP WITA aktif)
+[+00:00:02.000] [ASLI m=A p=OPS] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=85.2% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=-1.00ms | PDR=100.0% (1/1) | SensorACK=43/4 | Sebab=Jeda pemanasan MQ-2
+[+00:00:03.000] [ASLI m=A p=OPS] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=85.2% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.59ms | PDR=100.0% (2/2) | SensorACK=45/4 | Sebab=Jeda pemanasan MQ-2
+[+00:00:04.000] [ASLI m=A p=OPS] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=85.1% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.59ms | PDR=100.0% (3/3) | SensorACK=46/4 | Sebab=Jeda pemanasan MQ-2
+[04:57:08.000] [ASLI m=A p=OPS] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=85.1% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.64ms | PDR=100.0% (4/4) | SensorACK=48/4 | Sebab=Jeda pemanasan MQ-2
+[04:57:09.000] [ASLI m=A p=OPS] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=85.1% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.64ms | PDR=100.0% (5/5) | SensorACK=49/4 | Sebab=Jeda pemanasan MQ-2
+[WEB] Profil Operasi: DEMO
+[04:57:10.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=85.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.89ms | PDR=100.0% (6/6) | SensorACK=51/4 | Sebab=Jeda MQ demo
+[04:57:11.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=85.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.89ms | PDR=100.0% (7/7) | SensorACK=52/4 | Sebab=Jeda MQ demo
+[04:57:12.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.88ms | PDR=100.0% (8/8) | SensorACK=54/4 | Sebab=Jeda MQ demo
+[04:57:13.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.88ms | PDR=100.0% (9/9) | SensorACK=55/4 | Sebab=Jeda MQ demo
+[04:57:14.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.82ms | PDR=100.0% (10/10) | SensorACK=57/4 | Sebab=Jeda MQ demo
+[04:57:15.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.82ms | PDR=100.0% (11/11) | SensorACK=58/4 | Sebab=Jeda MQ demo
+[04:57:16.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.61ms | PDR=100.0% (12/12) | SensorACK=60/4 | Sebab=Jeda MQ demo
+[04:57:17.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.61ms | PDR=100.0% (13/13) | SensorACK=61/4 | Sebab=Jeda MQ demo
+[04:57:18.000] [ASLI m=A p=DEMO] STATUS=SIAGA    Bz=OFF | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[00011] A=[0,0,0,0,43] Zona=D5 KANAN JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=4.26ms | PDR=100.0% (15/15) | SensorACK=64/4 | Sebab=Api sesaat (konfirmasi)
+[04:57:19.000] [ASLI m=A p=DEMO] STATUS=BAHAYA   Bz=ON | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[00011] A=[0,0,0,0,29] Zona=D5 KANAN JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=4.26ms | PDR=100.0% (16/16) | SensorACK=65/4 | Sebab=API: D5 KANAN JAUH
+[04:57:20.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.81ms | PDR=100.0% (18/18) | SensorACK=68/4 | Sebab=Jeda MQ demo
+[04:57:21.000] [ASLI m=A p=DEMO] STATUS=SIAGA    Bz=OFF | T=29.2C RH=84.6% MQ=0(raw=0,142mV) | D=[00100] A=[0,0,0,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.81ms | PDR=100.0% (20/20) | SensorACK=70/4 | Sebab=Api sesaat (konfirmasi)
+[04:57:22.925] [TELEGRAM] OK (SIAGA) HTTP=200 | Latensi=1641ms | E2E=4592ms
+[04:57:22.000] [ASLI m=A p=DEMO] STATUS=SIAGA    Bz=OFF | T=29.2C RH=84.6% MQ=0(raw=0,142mV) | D=[11111] A=[0,0,0,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.64ms | PDR=100.0% (21/21) | SensorACK=72/4 | Sebab=Api sesaat (konfirmasi)
+[04:57:23.000] [ASLI m=A p=DEMO] STATUS=BAHAYA   Bz=ON | T=29.2C RH=84.5% MQ=0(raw=0,142mV) | D=[01111] A=[0,0,0,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.64ms | PDR=100.0% (23/23) | SensorACK=74/4 | Sebab=API: D3 TENGAH
+[04:57:24.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.73ms | PDR=100.0% (24/24) | SensorACK=76/4 | Sebab=Jeda MQ demo
+[04:57:25.000] [ASLI m=A p=DEMO] STATUS=SIAGA    Bz=OFF | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[11100] A=[312,304,120,0,0] Zona=D1 KIRI JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.73ms | PDR=100.0% (26/26) | SensorACK=78/4 | Sebab=Api sesaat (konfirmasi)
+[04:57:26.000] [ASLI m=A p=DEMO] STATUS=BAHAYA   Bz=ON | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[11100] A=[147,128,14,0,0] Zona=D1 KIRI JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.75ms | PDR=100.0% (27/27) | SensorACK=80/4 | Sebab=API: D1 KIRI JAUH
+[04:57:27.741] [TELEGRAM] OK (BAHAYA) HTTP=200 | Latensi=4734ms | E2E=7908ms
+[04:57:27.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.75ms | PDR=100.0% (29/29) | SensorACK=82/4 | Sebab=Jeda MQ demo
+[04:57:28.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.69ms | PDR=100.0% (30/30) | SensorACK=84/4 | Sebab=Jeda MQ demo
+[04:57:29.482] [TELEGRAM] OK (SIAGA) HTTP=200 | Latensi=1659ms | E2E=4449ms
+[04:57:29.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-46dBm | RTT=2.69ms | PDR=100.0% (31/31) | SensorACK=85/4 | Sebab=Jeda MQ demo
+[04:57:30.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-44dBm | RTT=2.78ms | PDR=100.0% (32/32) | SensorACK=87/4 | Sebab=Jeda MQ demo
+[04:57:31.223] [TELEGRAM] OK (BAHAYA) HTTP=200 | Latensi=1658ms | E2E=4690ms
+[04:57:31.000] [ASLI m=A p=DEMO] STATUS=PEMANASAN Bz=OFF | T=29.2C RH=84.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-44dBm | RTT=2.78ms | PDR=100.0% (33/33) | SensorACK=88/4 | Sebab=Jeda MQ demo
+[WEB] Profil Operasi: OPERASIONAL
+[04:57:32.000] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.2C RH=84.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.68ms | PDR=100.0% (35/35) | SensorACK=91/4 | Sebab=Di bawah ambang operasional
+[04:57:33.000] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.2C RH=84.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.68ms | PDR=100.0% (36/36) | SensorACK=92/4 | Sebab=Di bawah ambang operasional
+[04:57:34.000] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.2C RH=84.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-45dBm | RTT=2.57ms | PDR=100.0% (37/37) | SensorACK=94/4 | Sebab=Di bawah ambang operasional
+[04:57:35.000] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=85.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-45dBm | RTT=2.57ms | PDR=100.0% (38/38) | SensorACK=95/4 | Sebab=Di bawah ambang operasional
+[04:57:36.000] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=85.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-45dBm | RTT=3.60ms | PDR=100.0% (39/39) | SensorACK=97/4 | Sebab=Di bawah ambang operasional
+[04:57:37.000] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=85.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-46dBm | RTT=3.60ms | PDR=100.0% (40/40) | SensorACK=98/4 | Sebab=Di bawah ambang operasional
+[04:57:38.000] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=85.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.80ms | PDR=100.0% (41/41) | SensorACK=100/4 | Sebab=Di bawah ambang operasional
+[04:57:39.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.0% MQ=0(raw=0,142mV) | D=[00100] A=[0,0,0,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-45dBm | RTT=2.80ms | PDR=100.0% (43/43) | SensorACK=102/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:40.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.4% MQ=0(raw=0,142mV) | D=[00110] A=[0,0,1225,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-40dBm | RTT=2.66ms | PDR=100.0% (46/46) | SensorACK=106/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:41.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.4% MQ=0(raw=0,142mV) | D=[00100] A=[0,17,1598,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-45dBm | RTT=2.66ms | PDR=100.0% (48/48) | SensorACK=108/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:42.381] [TELEGRAM] OK (SIAGA) HTTP=200 | Latensi=1633ms | E2E=2532ms
+[04:57:42.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.3% MQ=0(raw=0,142mV) | D=[00100] A=[0,7,1487,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-44dBm | RTT=2.81ms | PDR=100.0% (52/52) | SensorACK=113/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:43.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.3% MQ=0(raw=0,142mV) | D=[00110] A=[0,0,12,288,0] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.81ms | PDR=100.0% (54/54) | SensorACK=115/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:44.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.3% MQ=0(raw=0,142mV) | D=[00111] A=[0,0,17,1646,571] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=4.59ms | PDR=100.0% (58/58) | SensorACK=120/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:45.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.2% MQ=0(raw=0,142mV) | D=[00011] A=[0,0,0,1935,2256] Zona=D5 KANAN JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=4.59ms | PDR=100.0% (61/61) | SensorACK=123/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:46.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.2% MQ=0(raw=0,142mV) | D=[00011] A=[0,0,0,2222,2185] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.82ms | PDR=100.0% (63/63) | SensorACK=126/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:47.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.2% MQ=0(raw=0,142mV) | D=[00011] A=[0,0,78,256,641] Zona=D5 KANAN JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.82ms | PDR=100.0% (66/66) | SensorACK=129/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:48.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.2% MQ=0(raw=0,142mV) | D=[00111] A=[0,48,1391,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-46dBm | RTT=4.44ms | PDR=100.0% (69/69) | SensorACK=133/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:49.000] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.2% MQ=0(raw=0,142mV) | D=[01111] A=[20,1105,196,0,0] Zona=D2 KIRI
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=4.44ms | PDR=100.0% (71/71) | SensorACK=135/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:50.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.2% MQ=0(raw=0,142mV) | D=[11100] A=[1997,297,0,0,0] Zona=D1 KIRI JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-46dBm | RTT=2.66ms | PDR=100.0% (75/75) | SensorACK=140/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:51.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.2% MQ=0(raw=0,142mV) | D=[11000] A=[0,0,0,0,0] Zona=D2 KIRI
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.56ms | PDR=100.0% (79/79) | SensorACK=144/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:52.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.3% MQ=0(raw=0,142mV) | D=[11000] A=[0,0,0,0,0] Zona=D2 KIRI
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.56ms | PDR=100.0% (80/80) | SensorACK=146/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:57:53.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=85.3% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-69dBm | RTT=2.73ms | PDR=100.0% (82/82) | SensorACK=148/4 | Sebab=Di bawah ambang operasional
+[04:57:54.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.1C RH=85.3% MQ=0(raw=0,142mV) | D=[11111] A=[1607,3539,4060,3219,2112] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.73ms | PDR=100.0% (85/85) | SensorACK=152/4 | Sebab=Indikasi interferensi IR matahari
+[04:57:55.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.0C RH=85.2% MQ=0(raw=0,142mV) | D=[11111] A=[1589,3632,4037,2128,1255] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.68ms | PDR=100.0% (90/90) | SensorACK=157/4 | Sebab=Indikasi interferensi IR matahari
+[04:57:56.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.0C RH=85.2% MQ=0(raw=0,142mV) | D=[11111] A=[1971,3759,4042,2555,1614] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.68ms | PDR=100.0% (94/94) | SensorACK=162/4 | Sebab=Indikasi interferensi IR matahari
+[04:57:57.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.0C RH=85.2% MQ=0(raw=0,142mV) | D=[11111] A=[2752,3849,4065,3678,1839] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.91ms | PDR=100.0% (96/96) | SensorACK=164/4 | Sebab=Indikasi interferensi IR matahari
+[04:57:58.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.0C RH=85.2% MQ=0(raw=0,142mV) | D=[11111] A=[0,0,0,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.91ms | PDR=100.0% (98/98) | SensorACK=167/4 | Sebab=Indikasi interferensi IR matahari
+[04:57:58.075] [TELEGRAM] OK (NORMAL) HTTP=200 | Latensi=1742ms | E2E=5284ms
+[04:57:59.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.0C RH=85.2% MQ=0(raw=0,142mV) | D=[11111] A=[0,0,0,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-46dBm | RTT=2.77ms | PDR=100.0% (99/99) | SensorACK=168/4 | Sebab=Indikasi interferensi IR matahari
+[04:58:00.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-57dBm | RTT=2.77ms | PDR=100.0% (101/101) | SensorACK=171/4 | Sebab=Di bawah ambang operasional
+[04:58:01.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-64dBm | RTT=2.66ms | PDR=100.0% (102/102) | SensorACK=172/4 | Sebab=Di bawah ambang operasional
+[04:58:02.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-57dBm | RTT=2.66ms | PDR=100.0% (103/103) | SensorACK=174/4 | Sebab=Di bawah ambang operasional
+[04:58:03.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.73ms | PDR=100.0% (104/104) | SensorACK=175/4 | Sebab=Di bawah ambang operasional
+[04:58:04.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.73ms | PDR=100.0% (105/105) | SensorACK=177/4 | Sebab=Di bawah ambang operasional
+[04:58:05.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.72ms | PDR=100.0% (106/106) | SensorACK=178/4 | Sebab=Di bawah ambang operasional
+[04:58:06.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.72ms | PDR=100.0% (107/107) | SensorACK=180/4 | Sebab=Di bawah ambang operasional
+[04:58:07.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.72ms | PDR=100.0% (108/108) | SensorACK=181/4 | Sebab=Di bawah ambang operasional
+[04:58:08.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.72ms | PDR=100.0% (109/109) | SensorACK=183/4 | Sebab=Di bawah ambang operasional
+[04:58:09.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.64ms | PDR=100.0% (110/110) | SensorACK=184/4 | Sebab=Di bawah ambang operasional
+[04:58:10.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.64ms | PDR=100.0% (111/111) | SensorACK=186/4 | Sebab=Di bawah ambang operasional
+[04:58:11.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.66ms | PDR=100.0% (112/112) | SensorACK=187/4 | Sebab=Di bawah ambang operasional
+[04:58:12.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.66ms | PDR=100.0% (113/113) | SensorACK=189/4 | Sebab=Di bawah ambang operasional
+[04:58:13.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.63ms | PDR=100.0% (114/114) | SensorACK=190/4 | Sebab=Di bawah ambang operasional
+[04:58:14.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.63ms | PDR=100.0% (115/115) | SensorACK=192/4 | Sebab=Di bawah ambang operasional
+[04:58:15.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.77ms | PDR=100.0% (116/116) | SensorACK=193/4 | Sebab=Di bawah ambang operasional
+[04:58:16.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.77ms | PDR=100.0% (117/117) | SensorACK=195/4 | Sebab=Di bawah ambang operasional
+[04:58:17.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.76ms | PDR=100.0% (118/118) | SensorACK=196/4 | Sebab=Di bawah ambang operasional
+[04:58:18.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.76ms | PDR=100.0% (119/119) | SensorACK=198/4 | Sebab=Di bawah ambang operasional
+[04:58:19.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.68ms | PDR=100.0% (120/120) | SensorACK=199/4 | Sebab=Di bawah ambang operasional
+[04:58:20.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.68ms | PDR=100.0% (121/121) | SensorACK=201/4 | Sebab=Di bawah ambang operasional
+[04:58:21.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.62ms | PDR=100.0% (122/122) | SensorACK=202/4 | Sebab=Di bawah ambang operasional
+[04:58:22.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.62ms | PDR=100.0% (123/123) | SensorACK=204/4 | Sebab=Di bawah ambang operasional
+[04:58:23.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.73ms | PDR=100.0% (124/124) | SensorACK=205/4 | Sebab=Di bawah ambang operasional
+[04:58:24.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.73ms | PDR=100.0% (125/125) | SensorACK=207/4 | Sebab=Di bawah ambang operasional
+[04:58:25.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.73ms | PDR=100.0% (126/126) | SensorACK=208/4 | Sebab=Di bawah ambang operasional
+[04:58:26.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.73ms | PDR=100.0% (127/127) | SensorACK=210/4 | Sebab=Di bawah ambang operasional
+[04:58:27.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.70ms | PDR=100.0% (128/128) | SensorACK=211/4 | Sebab=Di bawah ambang operasional
+[04:58:28.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.70ms | PDR=100.0% (129/129) | SensorACK=213/4 | Sebab=Di bawah ambang operasional
+[04:58:29.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=85.9% MQ=9(raw=27,164mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.72ms | PDR=100.0% (130/130) | SensorACK=214/4 | Sebab=Di bawah ambang operasional
+[04:58:30.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=87.1% MQ=60(raw=55,186mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.72ms | PDR=100.0% (131/131) | SensorACK=216/4 | Sebab=Di bawah ambang operasional
+[04:58:31.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=87.1% MQ=54(raw=53,183mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.59ms | PDR=100.0% (132/132) | SensorACK=217/4 | Sebab=Di bawah ambang operasional
+[04:58:32.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.0C RH=87.1% MQ=38(raw=30,168mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.59ms | PDR=100.0% (133/133) | SensorACK=219/4 | Sebab=Di bawah ambang operasional
+[04:58:33.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=87.5% MQ=17(raw=16,152mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.68ms | PDR=100.0% (134/134) | SensorACK=220/4 | Sebab=Di bawah ambang operasional
+[04:58:34.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=87.5% MQ=1(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.68ms | PDR=100.0% (135/135) | SensorACK=222/4 | Sebab=Di bawah ambang operasional
+[04:58:35.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=88.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.66ms | PDR=100.0% (136/136) | SensorACK=223/4 | Sebab=Di bawah ambang operasional
+[04:58:36.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=88.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.66ms | PDR=100.0% (137/137) | SensorACK=225/4 | Sebab=Di bawah ambang operasional
+[04:58:37.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.1C RH=88.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.78ms | PDR=100.0% (138/138) | SensorACK=226/4 | Sebab=Di bawah ambang operasional
+[04:58:38.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.2C RH=88.2% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.78ms | PDR=100.0% (139/139) | SensorACK=228/4 | Sebab=Di bawah ambang operasional
+[04:58:39.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.2C RH=88.2% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.78ms | PDR=100.0% (140/140) | SensorACK=229/4 | Sebab=Di bawah ambang operasional
+[04:58:40.003] [ASLI m=A p=OPS] STATUS=GANGGUAN Bz=OFF | T=nanC RH=nan% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=6.70ms | PDR=100.0% (141/141) | SensorACK=231/4 | Sebab=Periksa DHT22 sensor
+[04:58:41.003] [ASLI m=A p=OPS] STATUS=GANGGUAN Bz=OFF | T=nanC RH=nan% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.70ms | PDR=100.0% (142/142) | SensorACK=232/4 | Sebab=Periksa DHT22 sensor
+[04:58:42.692] [TELEGRAM] OK (GANGGUAN) HTTP=200 | Latensi=1588ms | E2E=2324ms
+[04:58:42.003] [ASLI m=A p=OPS] STATUS=GANGGUAN Bz=OFF | T=nanC RH=nan% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.70ms | PDR=100.0% (143/143) | SensorACK=234/4 | Sebab=Periksa DHT22 sensor
+[04:58:43.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.3C RH=89.4% MQ=1(raw=1,144mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.61ms | PDR=100.0% (144/144) | SensorACK=235/4 | Sebab=Di bawah ambang operasional
+[04:58:44.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.3C RH=89.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.61ms | PDR=100.0% (145/145) | SensorACK=237/4 | Sebab=Di bawah ambang operasional
+[04:58:45.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.3C RH=89.2% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.70ms | PDR=100.0% (146/146) | SensorACK=238/4 | Sebab=Di bawah ambang operasional
+[04:58:46.330] [TELEGRAM] OK (NORMAL) HTTP=200 | Latensi=1786ms | E2E=2944ms
+[04:58:46.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.3C RH=89.2% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.70ms | PDR=100.0% (147/147) | SensorACK=240/4 | Sebab=Di bawah ambang operasional
+[04:58:47.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.3C RH=89.2% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.70ms | PDR=100.0% (148/148) | SensorACK=241/4 | Sebab=Di bawah ambang operasional
+[04:58:48.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.4C RH=89.0% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=4.42ms | PDR=100.0% (149/149) | SensorACK=243/4 | Sebab=Di bawah ambang operasional
+[04:58:49.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.4C RH=89.0% MQ=2(raw=8,149mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.74ms | PDR=100.0% (150/150) | SensorACK=244/4 | Sebab=Di bawah ambang operasional
+[04:58:50.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.5C RH=88.5% MQ=33(raw=32,167mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.74ms | PDR=100.0% (151/151) | SensorACK=246/4 | Sebab=Di bawah ambang operasional
+[04:58:51.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.5C RH=88.5% MQ=30(raw=29,166mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.63ms | PDR=100.0% (152/152) | SensorACK=247/4 | Sebab=Di bawah ambang operasional
+[04:58:52.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.5C RH=88.5% MQ=49(raw=48,180mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.63ms | PDR=100.0% (153/153) | SensorACK=249/4 | Sebab=Di bawah ambang operasional
+[04:58:53.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.5C RH=87.9% MQ=30(raw=22,163mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.53ms | PDR=100.0% (154/154) | SensorACK=250/4 | Sebab=Di bawah ambang operasional
+[04:58:54.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.5C RH=87.9% MQ=44(raw=44,176mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.53ms | PDR=100.0% (155/155) | SensorACK=252/4 | Sebab=Di bawah ambang operasional
+[04:58:55.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.6C RH=88.0% MQ=45(raw=38,173mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.55ms | PDR=100.0% (156/156) | SensorACK=253/4 | Sebab=Di bawah ambang operasional
+[04:58:56.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.6C RH=88.0% MQ=35(raw=39,172mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.55ms | PDR=100.0% (157/157) | SensorACK=255/4 | Sebab=Di bawah ambang operasional
+[04:58:57.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.6C RH=88.0% MQ=24(raw=4,144mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.72ms | PDR=100.0% (158/158) | SensorACK=256/4 | Sebab=Di bawah ambang operasional
+[04:58:58.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.7C RH=87.7% MQ=1(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-60dBm | RTT=2.72ms | PDR=100.0% (159/159) | SensorACK=258/4 | Sebab=Di bawah ambang operasional
+[04:58:59.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.7C RH=87.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-76dBm | RTT=2.74ms | PDR=100.0% (160/160) | SensorACK=259/4 | Sebab=Di bawah ambang operasional
+[04:59:00.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.7C RH=87.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.74ms | PDR=100.0% (161/161) | SensorACK=261/4 | Sebab=Di bawah ambang operasional
+[04:59:01.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.7C RH=87.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.62ms | PDR=100.0% (162/162) | SensorACK=262/4 | Sebab=Di bawah ambang operasional
+[04:59:02.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.7C RH=87.5% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.62ms | PDR=100.0% (163/163) | SensorACK=264/4 | Sebab=Di bawah ambang operasional
+[04:59:03.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.8C RH=85.6% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.55ms | PDR=100.0% (164/164) | SensorACK=265/4 | Sebab=Di bawah ambang operasional
+[04:59:04.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.8C RH=85.6% MQ=829(raw=1258,1148mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.55ms | PDR=100.0% (165/165) | SensorACK=267/4 | Sebab=Di bawah ambang operasional
+[04:59:05.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.9C RH=84.8% MQ=242(raw=127,242mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.58ms | PDR=100.0% (166/166) | SensorACK=268/4 | Sebab=Di bawah ambang operasional
+[04:59:06.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.9C RH=84.8% MQ=76(raw=49,180mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.58ms | PDR=100.0% (167/167) | SensorACK=270/4 | Sebab=Di bawah ambang operasional
+[04:59:07.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.9C RH=84.8% MQ=97(raw=239,334mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.73ms | PDR=100.0% (168/168) | SensorACK=271/4 | Sebab=Di bawah ambang operasional
+[04:59:08.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.9C RH=84.5% MQ=822(raw=266,354mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.73ms | PDR=100.0% (170/170) | SensorACK=274/4 | Sebab=Di bawah ambang operasional
+[04:59:09.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.9C RH=84.5% MQ=164(raw=97,219mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.70ms | PDR=100.0% (171/171) | SensorACK=275/4 | Sebab=Di bawah ambang operasional
+[04:59:10.753] [TELEGRAM] OK (SIAGA) HTTP=200 | Latensi=1737ms | E2E=2621ms
+[04:59:10.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=29.9C RH=84.1% MQ=105(raw=208,309mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.70ms | PDR=100.0% (172/172) | SensorACK=277/4 | Sebab=Di bawah ambang operasional
+[04:59:11.003] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=29.9C RH=84.1% MQ=1895(raw=2672,2282mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.69ms | PDR=100.0% (174/174) | SensorACK=279/4 | Sebab=Asap tunggal (tunggu konfirmasi)
+[04:59:12.003] [ASLI m=A p=OPS] STATUS=GANGGUAN Bz=OFF | T=nanC RH=nan% MQ=2822(raw=2833,2411mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.69ms | PDR=100.0% (175/175) | SensorACK=281/4 | Sebab=Periksa DHT22 sensor
+[04:59:13.003] [ASLI m=A p=OPS] STATUS=GANGGUAN Bz=OFF | T=nanC RH=nan% MQ=1876(raw=1074,1004mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=2.62ms | PDR=100.0% (176/176) | SensorACK=282/4 | Sebab=Periksa DHT22 sensor
+[04:59:14.237] [TELEGRAM] OK (GANGGUAN) HTTP=200 | Latensi=1593ms | E2E=1604ms
+[04:59:14.003] [ASLI m=A p=OPS] STATUS=GANGGUAN Bz=OFF | T=nanC RH=nan% MQ=849(raw=316,394mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-48dBm | RTT=2.62ms | PDR=100.0% (177/177) | SensorACK=284/4 | Sebab=Periksa DHT22 sensor
+[04:59:15.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=83.8% MQ=242(raw=178,287mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-45dBm | RTT=2.73ms | PDR=100.0% (178/178) | SensorACK=285/4 | Sebab=Di bawah ambang operasional
+[04:59:16.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=83.8% MQ=122(raw=97,220mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-47dBm | RTT=2.73ms | PDR=100.0% (179/179) | SensorACK=287/4 | Sebab=Di bawah ambang operasional
+[04:59:17.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=83.8% MQ=63(raw=51,184mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.68ms | PDR=100.0% (180/180) | SensorACK=288/4 | Sebab=Di bawah ambang operasional
+[04:59:18.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=83.3% MQ=31(raw=21,158mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.68ms | PDR=100.0% (181/181) | SensorACK=290/4 | Sebab=Di bawah ambang operasional
+[04:59:19.003] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=83.3% MQ=8(raw=3,148mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-58dBm | RTT=2.72ms | PDR=100.0% (182/182) | SensorACK=291/4 | Sebab=Di bawah ambang operasional
+[04:59:20.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=82.8% MQ=1(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-59dBm | RTT=2.72ms | PDR=100.0% (183/183) | SensorACK=293/4 | Sebab=Di bawah ambang operasional
+[04:59:21.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=82.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.86ms | PDR=100.0% (184/184) | SensorACK=294/4 | Sebab=Di bawah ambang operasional
+[04:59:22.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=82.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.86ms | PDR=100.0% (185/185) | SensorACK=296/4 | Sebab=Di bawah ambang operasional
+[04:59:23.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=83.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.64ms | PDR=100.0% (186/186) | SensorACK=297/4 | Sebab=Di bawah ambang operasional
+[04:59:24.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=83.4% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.64ms | PDR=100.0% (187/187) | SensorACK=299/4 | Sebab=Di bawah ambang operasional
+[04:59:25.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=82.0% MQ=0(raw=0,142mV) | D=[00100] A=[0,26,705,43,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.89ms | PDR=100.0% (190/190) | SensorACK=302/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:26.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=82.0% MQ=0(raw=0,142mV) | D=[00100] A=[78,122,1857,112,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.89ms | PDR=100.0% (191/191) | SensorACK=304/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:27.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=83.0% MQ=542(raw=579,609mV) | D=[11111] A=[457,671,3812,762,407] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.56ms | PDR=100.0% (196/196) | SensorACK=309/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:28.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=83.0% MQ=469(raw=431,487mV) | D=[11111] A=[1159,1608,3932,1941,1064] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.56ms | PDR=100.0% (201/201) | SensorACK=315/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:29.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=83.0% MQ=414(raw=389,454mV) | D=[11111] A=[0,0,578,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.66ms | PDR=100.0% (202/202) | SensorACK=316/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:30.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.9% MQ=188(raw=137,252mV) | D=[00110] A=[0,64,880,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.66ms | PDR=100.0% (206/206) | SensorACK=321/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:30.027] [TELEGRAM] OK (SIAGA) HTTP=200 | Latensi=1743ms | E2E=5636ms
+[04:59:31.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.9% MQ=157(raw=113,236mV) | D=[00100] A=[0,30,1462,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.70ms | PDR=100.0% (207/207) | SensorACK=322/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:32.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.9% MQ=64(raw=46,180mV) | D=[00100] A=[0,1,1575,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.70ms | PDR=100.0% (208/208) | SensorACK=324/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:33.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.1C RH=82.7% MQ=56(raw=127,244mV) | D=[00100] A=[0,0,798,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.67ms | PDR=100.0% (209/209) | SensorACK=325/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:34.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.1C RH=82.7% MQ=346(raw=368,439mV) | D=[00100] A=[0,0,818,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.67ms | PDR=100.0% (210/210) | SensorACK=327/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:35.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=82.7% MQ=284(raw=275,364mV) | D=[00100] A=[0,0,528,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.64ms | PDR=100.0% (213/213) | SensorACK=330/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:36.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=82.7% MQ=207(raw=173,283mV) | D=[00100] A=[0,0,927,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.64ms | PDR=100.0% (218/218) | SensorACK=336/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:37.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.7% MQ=176(raw=177,285mV) | D=[00100] A=[0,59,1680,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.58ms | PDR=100.0% (219/219) | SensorACK=337/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:38.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.7% MQ=140(raw=113,232mV) | D=[01111] A=[457,913,3920,916,555] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.58ms | PDR=100.0% (221/221) | SensorACK=340/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:39.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.7% MQ=62(raw=46,180mV) | D=[11111] A=[0,0,110,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-53dBm | RTT=2.83ms | PDR=100.0% (226/226) | SensorACK=345/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:40.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.7% MQ=43(raw=31,167mV) | D=[11111] A=[0,0,0,88,111] Zona=D5 KANAN JAUH
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.83ms | PDR=100.0% (228/228) | SensorACK=348/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:41.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.7% MQ=5(raw=0,142mV) | D=[01111] A=[0,0,0,0,0] Zona=D3 TENGAH
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.67ms | PDR=100.0% (230/230) | SensorACK=350/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:42.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=81.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.67ms | PDR=100.0% (232/232) | SensorACK=353/4 | Sebab=Di bawah ambang operasional
+[04:59:43.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=81.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=3.38ms | PDR=100.0% (233/233) | SensorACK=354/4 | Sebab=Di bawah ambang operasional
+[04:59:44.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=81.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=3.38ms | PDR=100.0% (234/234) | SensorACK=356/4 | Sebab=Di bawah ambang operasional
+[04:59:45.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=81.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.69ms | PDR=100.0% (235/235) | SensorACK=357/4 | Sebab=Di bawah ambang operasional
+[04:59:46.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=30.0C RH=81.7% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,10,193,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-68dBm | RTT=2.69ms | PDR=100.0% (236/236) | SensorACK=359/4 | Sebab=Di bawah ambang operasional
+[04:59:47.923] [TELEGRAM] OK (NORMAL) HTTP=200 | Latensi=1737ms | E2E=5673ms
+[04:59:47.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.7% MQ=0(raw=0,142mV) | D=[00010] A=[47,16,48,706,34] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.74ms | PDR=100.0% (239/239) | SensorACK=362/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:48.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.8% MQ=584(raw=1022,961mV) | D=[00011] A=[156,208,280,1985,389] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-57dBm | RTT=2.74ms | PDR=100.0% (244/244) | SensorACK=368/4 | Sebab=Api tunggal (tunggu asap/panas)
+[04:59:49.562] [TELEGRAM] OK (SIAGA) HTTP=200 | Latensi=1557ms | E2E=2530ms
+[04:59:49.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.0C RH=81.8% MQ=222(raw=54,185mV) | D=[11111] A=[622,784,745,3737,671] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.57ms | PDR=100.0% (249/249) | SensorACK=373/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:50.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.3C RH=91.7% MQ=21(raw=0,142mV) | D=[11111] A=[422,465,508,3261,753] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=2.57ms | PDR=100.0% (254/254) | SensorACK=379/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:51.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=30.3C RH=91.7% MQ=1(raw=0,142mV) | D=[11111] A=[509,586,629,3376,478] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-49dBm | RTT=4.49ms | PDR=100.0% (259/259) | SensorACK=384/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:52.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=32.0C RH=100.0% MQ=0(raw=0,142mV) | D=[11111] A=[559,704,659,2258,549] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-50dBm | RTT=4.49ms | PDR=100.0% (262/262) | SensorACK=388/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:53.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=32.0C RH=100.0% MQ=0(raw=0,142mV) | D=[11111] A=[137,182,164,714,113] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.71ms | PDR=100.0% (266/266) | SensorACK=392/4 | Sebab=Indikasi interferensi IR matahari
+[04:59:54.007] [ASLI m=A p=OPS] STATUS=BAHAYA   Bz=ON | T=34.5C RH=100.0% MQ=2088(raw=2383,2050mV) | D=[00010] A=[0,0,0,208,0] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-55dBm | RTT=2.71ms | PDR=100.0% (270/270) | SensorACK=397/4 | Sebab=Fusi: Api + Asap MQ-2
+[04:59:55.007] [ASLI m=A p=OPS] STATUS=BAHAYA   Bz=ON | T=34.5C RH=100.0% MQ=2411(raw=2640,2255mV) | D=[00010] A=[0,0,0,227,0] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=3.04ms | PDR=100.0% (271/271) | SensorACK=398/4 | Sebab=Fusi: Api + Asap MQ-2
+[04:59:56.831] [TELEGRAM] OK (BAHAYA) HTTP=200 | Latensi=1735ms | E2E=2334ms
+[04:59:56.007] [ASLI m=A p=OPS] STATUS=BAHAYA   Bz=ON | T=34.5C RH=100.0% MQ=2634(raw=2844,2420mV) | D=[00000] A=[0,0,0,251,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-60dBm | RTT=3.04ms | PDR=100.0% (272/272) | SensorACK=400/4 | Sebab=Fusi: Asap Bahaya + Panas/RH
+[04:59:57.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=35.8C RH=100.0% MQ=988(raw=298,381mV) | D=[00000] A=[0,0,0,95,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-62dBm | RTT=2.72ms | PDR=100.0% (274/274) | SensorACK=402/4 | Sebab=Di bawah ambang operasional
+[04:59:58.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=35.8C RH=100.0% MQ=193(raw=117,236mV) | D=[00000] A=[0,0,0,80,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.72ms | PDR=100.0% (275/275) | SensorACK=404/4 | Sebab=Di bawah ambang operasional
+[04:59:59.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=35.8C RH=100.0% MQ=72(raw=60,190mV) | D=[00000] A=[0,0,0,150,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-44dBm | RTT=3.44ms | PDR=100.0% (276/276) | SensorACK=405/4 | Sebab=Di bawah ambang operasional
+[05:00:00.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=37.1C RH=100.0% MQ=225(raw=209,310mV) | D=[00000] A=[0,0,0,93,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-45dBm | RTT=3.44ms | PDR=100.0% (277/277) | SensorACK=407/4 | Sebab=Di bawah ambang operasional
+[05:00:00.032] [TELEGRAM] OK (NORMAL) HTTP=200 | Latensi=1716ms | E2E=3395ms
+[05:00:01.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=37.1C RH=100.0% MQ=191(raw=240,334mV) | D=[00010] A=[0,0,0,495,15] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-46dBm | RTT=2.71ms | PDR=100.0% (279/279) | SensorACK=409/4 | Sebab=Api tunggal (tunggu asap/panas)
+[05:00:02.007] [ASLI m=A p=OPS] STATUS=SIAGA    Bz=OFF | T=37.1C RH=100.0% MQ=119(raw=38,172mV) | D=[00010] A=[0,0,0,0,0] Zona=D4 KANAN
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.71ms | PDR=100.0% (280/280) | SensorACK=411/4 | Sebab=Api tunggal (tunggu asap/panas)
+[05:00:03.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=39.8C RH=81.9% MQ=24(raw=13,153mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-70dBm | RTT=2.66ms | PDR=100.0% (281/281) | SensorACK=412/4 | Sebab=Di bawah ambang operasional
+[05:00:04.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=39.8C RH=81.9% MQ=2(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-52dBm | RTT=2.66ms | PDR=100.0% (282/282) | SensorACK=414/4 | Sebab=Di bawah ambang operasional
+[05:00:05.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=40.8C RH=69.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-56dBm | RTT=2.68ms | PDR=100.0% (283/283) | SensorACK=415/4 | Sebab=Di bawah ambang operasional
+[05:00:05.049] [TELEGRAM] OK (SIAGA) HTTP=200 | Latensi=4880ms | E2E=4883ms
+[05:00:06.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=40.8C RH=69.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.68ms | PDR=100.0% (284/284) | SensorACK=417/4 | Sebab=Di bawah ambang operasional
+[05:00:07.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=40.8C RH=69.8% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-51dBm | RTT=2.58ms | PDR=100.0% (285/285) | SensorACK=418/4 | Sebab=Di bawah ambang operasional
+[05:00:08.007] [ASLI m=A p=OPS] STATUS=NORMAL   Bz=OFF | T=41.5C RH=64.9% MQ=0(raw=0,142mV) | D=[00000] A=[0,0,0,0,0] Zona=TIDAK ADA
+  ESP-NOW: TERHUBUNG | RSSI=-54dBm | RTT=2.58ms | PDR=100.0% (286/286) | SensorACK=420/4 | Sebab=Di bawah ambang operasional
